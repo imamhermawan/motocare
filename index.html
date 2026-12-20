@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MotoCare Pro — Pengingat Servis & Perawatan Motor</title>
+  
+  <!-- Favicon Resmi MotoCare Pro -->
+  <link rel="icon" type="image/png" href="https://github.com/digitalinsani/motocare/blob/main/motocare-logo.png?raw=true" />
+  <link rel="apple-touch-icon" href="https://github.com/digitalinsani/motocare/blob/main/motocare-logo.png?raw=true" />
+
+  <!-- Meta Preview saat link dibagikan di WhatsApp / Media Sosial -->
+  <meta name="description" content="Aplikasi pemantau jadwal servis motor, standar komponen pabrikan, dan pengingat otomatis berkala." />
+  <meta property="og:title" content="MotoCare Pro — Pengingat Servis Motor" />
+  <meta property="og:description" content="Pantau kilometer dan masa pakai suku cadang motor Anda secara presisi." />
+  <meta property="og:image" content="https://github.com/digitalinsani/motocare/blob/main/motocare-logo.png?raw=true" />
+  <meta name="theme-color" content="#090D16" />
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #090D16; /* Menyesuaikan tema gelap MotoCare Pro agar tidak berkedip putih */
+      overflow: hidden; /* Mencegah scrollbar ganda */
+    }
+
+    .iframe-container {
+      width: 100%;
+      height: 100dvh; /* Pas di layar HP dan browser modern tanpa terpotong address bar */
+      overflow: hidden;
+      display: flex;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="iframe-container">
+    <iframe
+      id="app"
+      src="https://script.google.com/macros/s/AKfycbyOT9NujIc2omqOEcBTByjMtbT_lyS5tuEBJh18V-9wSSYHkLgLtUEna54f6s9_0yy-/exec"
+      scrolling="yes"
+      allowfullscreen="true"
+      webkitallowfullscreen="true"
+      mozallowfullscreen="true"
+      allow="fullscreen; clipboard-write">
+    </iframe>
+  </div>
+</body>
+</html>
